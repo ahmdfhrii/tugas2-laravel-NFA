@@ -9,10 +9,10 @@
     <h1>Selamat Datang</h1>
     <p>Ini adalah halaman genres</p>
 
-    @foreach ($genres as $item)
+    @foreach ($genres as $genre)
         <ul>
-            <li>{{ $item['name'] }}</li>
-            <li>{{ $item['description'] }}</li>
+            <li>{{ $genre['name'] }}</li>
+            <li>{{ $genre['description'] }}</li>
         </ul>
     @endforeach
 </body>
